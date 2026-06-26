@@ -59,22 +59,6 @@ The project includes multiple visualizations using Matplotlib, such as:
 
 These graphs help present the analysis in a simple and understandable way.
 
-
-# How to Run
-
-1. Clone this repository.
-
-2. Install the required libraries:
-
-```bash
-pip install pandas matplotlib
-```
-
-3. Open the notebook in Google Colab or Jupyter Notebook.
-
-4. Run all the cells to reproduce the analysis and visualizations.
-
-
 # What I Learned
 
 Through this project, I gained practical experience in:
